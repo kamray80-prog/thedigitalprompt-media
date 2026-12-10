@@ -1,126 +1,238 @@
 {
- "pinterest_board_name": "Digital Products to Sell",
- "pinterest_board_id": "872642933988172834",
- "posts": [
-  {
-   "due": "2026-12-04T18:00:00-05:00",
-   "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-prompts-product.mp4",
-   "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-prompts-product.png",
-   "keyword": "PRODUCT",
-   "instagram_caption": null,
-   "tiktok_caption": null,
-   "pinterest_title": "3 AI Prompts to Create a Digital Product to Sell (Beginner Guide)",
-   "pinterest_description": "Turn what you already know into a printable guide, planner or template with 3 simple AI prompts: find the problem people pay to solve, outline the product, and write a listing buyers can find. Beginner friendly. Free prompt pack at thedigitalprompt.store",
-   "pinterest_link": "https://thedigitalprompt.store",
-   "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-prompts-product.mp4"
-  },
-  {
-   "due": "2026-12-05T13:00:00-05:00",
-   "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-5-ai-tools.mp4",
-   "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-5-ai-tools.png",
-   "keyword": "TOOLS",
-   "instagram_caption": null,
-   "tiktok_caption": null,
-   "pinterest_title": "5 Free AI Tools for Small Business Owners and Solopreneurs",
-   "pinterest_description": "The AI tool stack that runs a one-person business: Claude for strategy and writing, Canva for design, CapCut for video captions, ManyChat for automatic DMs and Buffer for scheduling. All have free plans to start. More business systems at thedigitalprompt.store",
-   "pinterest_link": "https://thedigitalprompt.store",
-   "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-5-ai-tools.mp4"
-  },
-  {
-   "due": "2026-12-05T18:00:00-05:00",
-   "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-dashboard.mp4",
-   "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-dashboard.png",
-   "keyword": "DASHBOARD",
-   "instagram_caption": null,
-   "tiktok_caption": null,
-   "pinterest_title": "One-Screen AI Business Dashboard for Entrepreneurs",
-   "pinterest_description": "Running more than one brand or project? Use AI to build one dashboard with every project, owner, deadline, status and next step, plus weekly post ideas for each brand. Built for solopreneurs, CEOs and small teams. Get the full prompt at thedigitalprompt.store",
-   "pinterest_link": "https://thedigitalprompt.store/products/the-multi-brand-ceo-dashboard-prompt-ai-business-dashboard-post-ideas-for-every-brand",
-   "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-dashboard.mp4"
-  },
-  {
-   "due": "2026-12-06T13:00:00-05:00",
-   "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-planner.mp4",
-   "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-planner.png",
-   "keyword": "PLANNER",
-   "instagram_caption": null,
-   "tiktok_caption": null,
-   "pinterest_title": "How to Make a Printable Planner to Sell With AI and Canva",
-   "pinterest_description": "Make a printable planner in under an hour: let AI write the pages and trackers, design it with a Canva template, export a print-ready PDF and let AI write an SEO listing. Planners sell every January. More prompts at thedigitalprompt.store",
-   "pinterest_link": "https://thedigitalprompt.store",
-   "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-planner.mp4"
-  },
-  {
-   "due": "2026-12-06T18:00:00-05:00",
-   "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-niche.mp4",
-   "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-niche.png",
-   "keyword": "NICHE",
-   "instagram_caption": null,
-   "tiktok_caption": null,
-   "pinterest_title": "How to Find a Digital Product Idea With AI (3 Prompts)",
-   "pinterest_description": "Don't know what digital product to sell? Let AI interview you about your skills and hobbies, turn your answers into product ideas people already search for, and score each one on demand, ease and price. Free prompt pack at thedigitalprompt.store",
-   "pinterest_link": "https://thedigitalprompt.store",
-   "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-niche.mp4"
-  },
-  {
-   "due": "2026-12-07T13:00:00-05:00",
-   "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-budget.mp4",
-   "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-budget.png",
-   "keyword": "BUDGET",
-   "instagram_caption": "My money gets a 60-second AI check-up every month. Needs, wants, savings, and where it leaks.\n\nComment BUDGET for the prompts. (Not financial advice.)\n\n#budgeting #moneytips #aiprompts #personalfinance #smallbusiness",
-   "tiktok_caption": "The 60-second money check I run with AI 👇\n1) Here are my monthly income and bills: [paste]. Sort them into needs, wants and savings.\n2) Show me 3 places to free up money and how much each saves.\n3) Build a simple monthly budget table I can copy into a spreadsheet.\nRemove account numbers first. Not financial advice.\nFull system: thedigitalprompt.store\n#budgeting #moneytips #aiprompts #personalfinance",
-   "pinterest_title": "Simple AI Budget Planner Prompts for Personal and Business Money",
-   "pinterest_description": "Use 3 AI prompts to sort your bills into needs, wants and savings, find where money leaks each month and build a budget table you can copy into a spreadsheet. Not financial advice. Full credit and budget system at thedigitalprompt.store",
-   "pinterest_link": "https://thedigitalprompt.store/products/credit-cash-command-center",
-   "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-budget.mp4"
-  },
-  {
-   "due": "2026-12-07T18:00:00-05:00",
-   "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-myths.mp4",
-   "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-myths.png",
-   "keyword": "START",
-   "instagram_caption": "You don't need 10K followers to sell a digital product. These 3 myths keep more people stuck than any skill gap.\n\nComment START for my free prompt pack.\n\n#digitalproducts #onlinebusiness #sidehustle #etsytips #beginnerfriendly",
-   "tiktok_caption": "3 myths stopping you from selling digital products 👇\n1) You need followers. Buyers find products by search on Etsy, Pinterest and Google.\n2) You need to be an expert. You just need to be a few steps ahead.\n3) You need to be a designer. Templates + AI do the heavy lifting.\nFree prompt pack: thedigitalprompt.store\n#digitalproducts #onlinebusiness #sidehustle #etsytips",
-   "pinterest_title": "3 Myths About Selling Digital Products (and What Works)",
-   "pinterest_description": "You don't need a big following, expert status or design skills to sell digital products. Buyers find products through search on Etsy, Pinterest and Google, and templates plus AI handle the heavy lifting. Free prompt pack at thedigitalprompt.store",
-   "pinterest_link": "https://thedigitalprompt.store",
-   "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-myths.mp4"
-  },
-  {
-   "due": "2026-12-08T13:00:00-05:00",
-   "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-listing.mp4",
-   "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-listing.png",
-   "keyword": "LISTING",
-   "instagram_caption": "Great product, zero views? It's usually the listing. 4 prompts for a listing that shows up in search.\n\nComment LISTING for all 4.\n\n#etsyseo #etsytips #digitalproducts #aiprompts #shopifytips",
-   "tiktok_caption": "Great product, zero views? Fix the listing 👇\n1) List 20 phrases buyers type when looking for [product].\n2) Write a title under 140 characters, most-searched phrase first.\n3) Write a description: who it's for, what's inside, how to use it.\n4) Give me 13 tags, each under 20 characters.\nMore at thedigitalprompt.store\n#etsyseo #etsytips #digitalproducts #aiprompts",
-   "pinterest_title": "Etsy SEO Listing Prompts for Digital Products",
-   "pinterest_description": "4 AI prompts for a digital product listing that gets found: the phrases buyers search, a title with the top phrase first, a clear description and 13 tags. Works for Etsy and Shopify. Beginner guide at thedigitalprompt.store",
-   "pinterest_link": "https://thedigitalprompt.store/products/digital-product-income-blueprint-sell-digital-products-with-ai",
-   "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-listing.mp4"
-  },
-  {
-   "due": "2026-12-08T18:00:00-05:00",
-   "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-weekend.mp4",
-   "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-weekend.png",
-   "keyword": "IDEAS",
-   "instagram_caption": "5 digital products a beginner can finish this weekend. Pick one. Finish it by Sunday.\n\nComment IDEAS for a starter prompt for each.\n\n#digitalproductideas #passiveincome #aiprompts #sidehustleideas #canva",
-   "tiktok_caption": "5 digital products you can make this weekend 👇\n1) Printable checklist\n2) Prompt pack\n3) Budget spreadsheet template\n4) 30-day planner\n5) 10-page mini guide\nStarter prompts + guide: thedigitalprompt.store\n#digitalproductideas #passiveincome #aiprompts #sidehustle",
-   "pinterest_title": "5 Easy Digital Products to Sell for Beginners",
-   "pinterest_description": "Five beginner-friendly digital products you can finish in one weekend with AI: a printable checklist, a prompt pack, a budget spreadsheet template, a 30-day planner and a 10-page mini guide. Step-by-step guide at thedigitalprompt.store",
-   "pinterest_link": "https://thedigitalprompt.store/products/digital-product-income-blueprint-sell-digital-products-with-ai",
-   "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-weekend.mp4"
-  },
-  {
-   "due": "2026-12-09T13:00:00-05:00",
-   "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-origin.mp4",
-   "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-origin.png",
-   "keyword": "BLUEPRINT",
-   "instagram_caption": "I didn't set out to sell tools. I built them to survive my own to-do list. Everything I sell, I needed first.\n\nComment BLUEPRINT for the guide that started it.\n\n#digitalproducts #buildinpublic #aitools #solopreneur #smallbusiness",
-   "tiktok_caption": "Everything I sell, I built because I needed it first.\nToo many brands, tabs and ideas, no system. So I built my own with AI: a dashboard, a money system and a product guide.\nNow they're yours: thedigitalprompt.store\n#buildinpublic #digitalproducts #aitools #solopreneur",
-   "pinterest_title": "How to Create and Sell Digital Products With AI (Beginner Guide)",
-   "pinterest_description": "The Digital Product Income Blueprint is a beginner's guide to creating and selling digital products with AI, built from the systems behind The Digital Prompt. Pick a product, build it, list it so buyers find it and make your first sale.",
-   "pinterest_link": "https://thedigitalprompt.store/products/digital-product-income-blueprint-sell-digital-products-with-ai",
-   "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-origin.mp4"
-  }
- ]
+  "pinterest_board_name": "Digital Products to Sell",
+  "pinterest_board_id": "872642933988172834",
+  "posts": [
+    {
+      "due": "2026-12-04T18:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-prompts-product.mp4",
+      "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-prompts-product.png",
+      "keyword": "PRODUCT",
+      "instagram_caption": null,
+      "tiktok_caption": null,
+      "pinterest_title": "3 AI Prompts to Create a Digital Product to Sell (Beginner Guide)",
+      "pinterest_description": "Turn what you already know into a printable guide, planner or template with 3 simple AI prompts: find the problem people pay to solve, outline the product, and write a listing buyers can find. Beginner friendly. Free prompt pack at thedigitalprompt.store",
+      "pinterest_link": "https://thedigitalprompt.store",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-prompts-product.mp4"
+    },
+    {
+      "due": "2026-12-05T13:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-5-ai-tools.mp4",
+      "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-5-ai-tools.png",
+      "keyword": "TOOLS",
+      "instagram_caption": null,
+      "tiktok_caption": null,
+      "pinterest_title": "5 Free AI Tools for Small Business Owners and Solopreneurs",
+      "pinterest_description": "The AI tool stack that runs a one-person business: Claude for strategy and writing, Canva for design, CapCut for video captions, ManyChat for automatic DMs and Buffer for scheduling. All have free plans to start. More business systems at thedigitalprompt.store",
+      "pinterest_link": "https://thedigitalprompt.store",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-5-ai-tools.mp4"
+    },
+    {
+      "due": "2026-12-05T18:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-dashboard.mp4",
+      "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-dashboard.png",
+      "keyword": "DASHBOARD",
+      "instagram_caption": null,
+      "tiktok_caption": null,
+      "pinterest_title": "One-Screen AI Business Dashboard for Entrepreneurs",
+      "pinterest_description": "Running more than one brand or project? Use AI to build one dashboard with every project, owner, deadline, status and next step, plus weekly post ideas for each brand. Built for solopreneurs, CEOs and small teams. Get the full prompt at thedigitalprompt.store",
+      "pinterest_link": "https://thedigitalprompt.store/products/the-multi-brand-ceo-dashboard-prompt-ai-business-dashboard-post-ideas-for-every-brand",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-dashboard.mp4"
+    },
+    {
+      "due": "2026-12-06T13:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-planner.mp4",
+      "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-planner.png",
+      "keyword": "PLANNER",
+      "instagram_caption": null,
+      "tiktok_caption": null,
+      "pinterest_title": "How to Make a Printable Planner to Sell With AI and Canva",
+      "pinterest_description": "Make a printable planner in under an hour: let AI write the pages and trackers, design it with a Canva template, export a print-ready PDF and let AI write an SEO listing. Planners sell every January. More prompts at thedigitalprompt.store",
+      "pinterest_link": "https://thedigitalprompt.store",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-planner.mp4"
+    },
+    {
+      "due": "2026-12-06T18:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-niche.mp4",
+      "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-niche.png",
+      "keyword": "NICHE",
+      "instagram_caption": null,
+      "tiktok_caption": null,
+      "pinterest_title": "How to Find a Digital Product Idea With AI (3 Prompts)",
+      "pinterest_description": "Don't know what digital product to sell? Let AI interview you about your skills and hobbies, turn your answers into product ideas people already search for, and score each one on demand, ease and price. Free prompt pack at thedigitalprompt.store",
+      "pinterest_link": "https://thedigitalprompt.store",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-niche.mp4"
+    },
+    {
+      "due": "2026-12-07T13:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-budget.mp4",
+      "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-budget.png",
+      "keyword": "BUDGET",
+      "instagram_caption": "My money gets a 60-second AI check-up every month. Needs, wants, savings, and where it leaks.\n\nComment BUDGET for the prompts. (Not financial advice.)\n\n#budgeting #moneytips #aiprompts #personalfinance #smallbusiness",
+      "tiktok_caption": "The 60-second money check I run with AI 👇\n1) Here are my monthly income and bills: [paste]. Sort them into needs, wants and savings.\n2) Show me 3 places to free up money and how much each saves.\n3) Build a simple monthly budget table I can copy into a spreadsheet.\nRemove account numbers first. Not financial advice.\nFull system: thedigitalprompt.store\n#budgeting #moneytips #aiprompts #personalfinance",
+      "pinterest_title": "Simple AI Budget Planner Prompts for Personal and Business Money",
+      "pinterest_description": "Use 3 AI prompts to sort your bills into needs, wants and savings, find where money leaks each month and build a budget table you can copy into a spreadsheet. Not financial advice. Full credit and budget system at thedigitalprompt.store",
+      "pinterest_link": "https://thedigitalprompt.store/products/credit-cash-command-center",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-budget.mp4"
+    },
+    {
+      "due": "2026-12-07T18:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-myths.mp4",
+      "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-myths.png",
+      "keyword": "START",
+      "instagram_caption": "You don't need 10K followers to sell a digital product. These 3 myths keep more people stuck than any skill gap.\n\nComment START for my free prompt pack.\n\n#digitalproducts #onlinebusiness #sidehustle #etsytips #beginnerfriendly",
+      "tiktok_caption": "3 myths stopping you from selling digital products 👇\n1) You need followers. Buyers find products by search on Etsy, Pinterest and Google.\n2) You need to be an expert. You just need to be a few steps ahead.\n3) You need to be a designer. Templates + AI do the heavy lifting.\nFree prompt pack: thedigitalprompt.store\n#digitalproducts #onlinebusiness #sidehustle #etsytips",
+      "pinterest_title": "3 Myths About Selling Digital Products (and What Works)",
+      "pinterest_description": "You don't need a big following, expert status or design skills to sell digital products. Buyers find products through search on Etsy, Pinterest and Google, and templates plus AI handle the heavy lifting. Free prompt pack at thedigitalprompt.store",
+      "pinterest_link": "https://thedigitalprompt.store",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-myths.mp4"
+    },
+    {
+      "due": "2026-12-08T13:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-listing.mp4",
+      "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-listing.png",
+      "keyword": "LISTING",
+      "instagram_caption": "Great product, zero views? It's usually the listing. 4 prompts for a listing that shows up in search.\n\nComment LISTING for all 4.\n\n#etsyseo #etsytips #digitalproducts #aiprompts #shopifytips",
+      "tiktok_caption": "Great product, zero views? Fix the listing 👇\n1) List 20 phrases buyers type when looking for [product].\n2) Write a title under 140 characters, most-searched phrase first.\n3) Write a description: who it's for, what's inside, how to use it.\n4) Give me 13 tags, each under 20 characters.\nMore at thedigitalprompt.store\n#etsyseo #etsytips #digitalproducts #aiprompts",
+      "pinterest_title": "Etsy SEO Listing Prompts for Digital Products",
+      "pinterest_description": "4 AI prompts for a digital product listing that gets found: the phrases buyers search, a title with the top phrase first, a clear description and 13 tags. Works for Etsy and Shopify. Beginner guide at thedigitalprompt.store",
+      "pinterest_link": "https://thedigitalprompt.store/products/digital-product-income-blueprint-sell-digital-products-with-ai",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-listing.mp4"
+    },
+    {
+      "due": "2026-12-08T18:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-weekend.mp4",
+      "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-weekend.png",
+      "keyword": "IDEAS",
+      "instagram_caption": "5 digital products a beginner can finish this weekend. Pick one. Finish it by Sunday.\n\nComment IDEAS for a starter prompt for each.\n\n#digitalproductideas #passiveincome #aiprompts #sidehustleideas #canva",
+      "tiktok_caption": "5 digital products you can make this weekend 👇\n1) Printable checklist\n2) Prompt pack\n3) Budget spreadsheet template\n4) 30-day planner\n5) 10-page mini guide\nStarter prompts + guide: thedigitalprompt.store\n#digitalproductideas #passiveincome #aiprompts #sidehustle",
+      "pinterest_title": "5 Easy Digital Products to Sell for Beginners",
+      "pinterest_description": "Five beginner-friendly digital products you can finish in one weekend with AI: a printable checklist, a prompt pack, a budget spreadsheet template, a 30-day planner and a 10-page mini guide. Step-by-step guide at thedigitalprompt.store",
+      "pinterest_link": "https://thedigitalprompt.store/products/digital-product-income-blueprint-sell-digital-products-with-ai",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-weekend.mp4"
+    },
+    {
+      "due": "2026-12-09T13:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-origin.mp4",
+      "pin_image": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/pins/dp-origin.png",
+      "keyword": "BLUEPRINT",
+      "instagram_caption": "I didn't set out to sell tools. I built them to survive my own to-do list. Everything I sell, I needed first.\n\nComment BLUEPRINT for the guide that started it.\n\n#digitalproducts #buildinpublic #aitools #solopreneur #smallbusiness",
+      "tiktok_caption": "Everything I sell, I built because I needed it first.\nToo many brands, tabs and ideas, no system. So I built my own with AI: a dashboard, a money system and a product guide.\nNow they're yours: thedigitalprompt.store\n#buildinpublic #digitalproducts #aitools #solopreneur",
+      "pinterest_title": "How to Create and Sell Digital Products With AI (Beginner Guide)",
+      "pinterest_description": "The Digital Product Income Blueprint is a beginner's guide to creating and selling digital products with AI, built from the systems behind The Digital Prompt. Pick a product, build it, list it so buyers find it and make your first sale.",
+      "pinterest_link": "https://thedigitalprompt.store/products/digital-product-income-blueprint-sell-digital-products-with-ai",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-origin.mp4"
+    },
+    {
+      "due": "2026-12-11T13:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-pricing.mp4",
+      "keyword": "START",
+      "instagram_caption": "Underpricing is the most common beginner mistake. These 3 prompts set your price from what buyers already pay. 💾 Save this.\n\nComment START and I'll DM you my free prompt pack.\n\n#digitalproducts #pricingstrategy #aiprompts #etsyseller #sidehustle",
+      "tiktok_caption": "Stop guessing your price 👇\n1) List 10 products like mine and their prices. Show the low, average and high.\n2) Compare my product to them. What makes mine worth more, and what's missing?\n3) Suggest a launch price and a regular price, with one line on why.\nFree prompt pack: thedigitalprompt.store\n#digitalproducts #pricing #aiprompts #sidehustle",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-pricing.mp4"
+    },
+    {
+      "due": "2026-12-11T18:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-listing-v2.mp4",
+      "keyword": "LISTING",
+      "instagram_caption": "Nobody can buy what nobody can find. If your product gets no views, start with the title, description and tags.\n\nComment LISTING and I'll send you the 4 prompts I use.\n\n#etsyseo #digitalproducts #etsyseller #aiprompts #shopifytips",
+      "tiktok_caption": "No views on your product? Fix the listing first 👇\n1) List 20 phrases buyers type when looking for [product].\n2) Write a title under 140 characters, most-searched phrase first.\n3) Write a description: who it's for, what's inside, how to use it.\n4) Give me 13 tags, each under 20 characters.\nMore at thedigitalprompt.store\n#etsyseo #etsytips #digitalproducts #aiprompts",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-listing-v2.mp4"
+    },
+    {
+      "due": "2026-12-12T13:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-budget-v2.mp4",
+      "keyword": "BUDGET",
+      "instagram_caption": "New year, same money leaks? One AI check-up shows you where it all goes: needs, wants, savings.\n\nComment BUDGET for the prompts. (Not financial advice.)\n\n#budgeting #moneytips #newyeargoals #aiprompts #personalfinance",
+      "tiktok_caption": "Do this before January 👇\n1) Here are my monthly income and bills: [paste]. Sort them into needs, wants and savings.\n2) Show me 3 places to free up money and how much each saves.\n3) Build a simple monthly budget table I can copy into a spreadsheet.\nRemove account numbers first. Not financial advice. Full system: thedigitalprompt.store\n#budgeting #moneytips #aiprompts #newyeargoals",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-budget-v2.mp4"
+    },
+    {
+      "due": "2026-12-12T18:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-repurpose.mp4",
+      "keyword": "START",
+      "instagram_caption": "You don't need a new idea every day. One product gives you a whole week of posts: hooks, scripts and a plan.\n\nComment START and I'll DM you my free prompt pack.\n\n#contentcreation #digitalproducts #aiprompts #contentplan #solopreneur",
+      "tiktok_caption": "1 product = 10 posts 👇\n1) Here's my product: [describe]. Write 10 short hooks about the problem it solves.\n2) Turn hooks 1-5 into short video scripts: hook, 3 steps, call to action.\n3) Make a 7-day posting plan from these scripts, best ones first.\nFree prompt pack: thedigitalprompt.store\n#contentcreation #aiprompts #digitalproducts #solopreneur",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-repurpose.mp4"
+    },
+    {
+      "due": "2026-12-13T13:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-weekend-v2.mp4",
+      "keyword": "IDEAS",
+      "instagram_caption": "Your weekend project could be your first sale. 5 beginner products you can finish by Sunday night.\n\nComment IDEAS and I'll DM you a starter prompt for each one.\n\n#digitalproductideas #weekendproject #aiprompts #sidehustleideas #passiveincome",
+      "tiktok_caption": "Weekend plan: make one of these 👇\n1) Printable checklist\n2) Prompt pack\n3) Budget spreadsheet template\n4) 30-day planner\n5) 10-page mini guide\nStarter prompts + guide: thedigitalprompt.store\n#digitalproductideas #weekendproject #aiprompts #sidehustle",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-weekend-v2.mp4"
+    },
+    {
+      "due": "2026-12-13T18:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-niche-v2.mp4",
+      "keyword": "NICHE",
+      "instagram_caption": "Still stuck on what to sell? Let AI ask the questions. Your answers point to the product.\n\nComment NICHE for the 3 prompts.\n\n#digitalproductideas #findyourniche #aiprompts #onlinebusiness #beginners",
+      "tiktok_caption": "Can't pick a product? Let AI interview you 👇\n1) Interview me with 10 questions about my skills, job and hobbies.\n2) From my answers, give 5 digital product ideas people already search for.\n3) Score each idea 1-10 on demand, ease and price. Pick one.\nFree prompt pack: thedigitalprompt.store\n#findyourniche #aiprompts #digitalproductideas #onlinebusiness",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-niche-v2.mp4"
+    },
+    {
+      "due": "2026-12-14T13:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-reviews.mp4",
+      "keyword": "START",
+      "instagram_caption": "The best product ideas are hiding in bad reviews. Find what buyers complain about, then make the fix.\n\nComment START and I'll DM you my free prompt pack.\n\n#productideas #digitalproducts #aiprompts #marketresearch #etsyseller",
+      "tiktok_caption": "Your next product is in the 1-star reviews 👇\n1) Here are 20 reviews of a popular [product]: [paste]. List every complaint.\n2) Group the complaints and rank them by how often they come up.\n3) Outline a product that fixes complaint #1. Give it a name that says so.\nFree prompt pack: thedigitalprompt.store\n#productideas #marketresearch #aiprompts #digitalproducts",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-reviews.mp4"
+    },
+    {
+      "due": "2026-12-14T18:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-dashboard-v2.mp4",
+      "keyword": "DASHBOARD",
+      "instagram_caption": "Juggling more than one brand? Get it all on one page before the new year: deadlines, status, next posts.\n\nComment DASHBOARD for the starter prompt.\n\n#businessorganization #aiprompts #ceolife #solopreneur #yearendplanning",
+      "tiktok_caption": "Every brand, one screen 👇\n1) Here are my brands and projects: [list]. Build a table: project, owner, deadline, status, next step.\n2) Flag anything due in 7 days and anything with no next step.\n3) Give me 3 post ideas per brand for this week.\nFull version: thedigitalprompt.store\n#aiprompts #productivity #smallbusiness #ceolife",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-dashboard-v2.mp4"
+    },
+    {
+      "due": "2026-12-15T13:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-5-ai-tools-v2.mp4",
+      "keyword": "TOOLS",
+      "instagram_caption": "No team, no problem. 5 AI tools handle my planning, design, editing, DMs and scheduling, and they all start free.\n\nComment TOOLS and I'll DM you how I set them up.\n\n#aitools #solopreneur #onepersonbusiness #claudeai #canva",
+      "tiktok_caption": "The 5 free AI tools behind my 1-person business 👇\n1) Claude: plans + writing\n2) Canva: design\n3) CapCut: auto captions\n4) ManyChat: auto DMs\n5) Buffer: scheduling\nMore at thedigitalprompt.store\n#aitools #solopreneur #claudeai #onepersonbusiness",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-5-ai-tools-v2.mp4"
+    },
+    {
+      "due": "2026-12-15T18:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-launch.mp4",
+      "keyword": "BLUEPRINT",
+      "instagram_caption": "Want your first sale in January? Start this week. One product, 4 weekly steps, and today's first task.\n\nComment BLUEPRINT and I'll DM you the step-by-step guide.\n\n#digitalproducts #newyeargoals #productlaunch #aiprompts #sidehustle",
+      "tiktok_caption": "Plan a January launch in 3 prompts 👇\n1) Here are my 5 product ideas: [list]. Which one can I finish in 2 weeks?\n2) Break it into 4 weeks: build, listing, content, launch.\n3) What's the one thing I should do today?\nStep-by-step guide: thedigitalprompt.store\n#productlaunch #newyeargoals #digitalproducts #aiprompts",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-launch.mp4"
+    },
+    {
+      "due": "2026-12-16T13:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-myths-v2.mp4",
+      "keyword": "START",
+      "instagram_caption": "No big following? Not an expert? Can't design? None of that stops you from selling a digital product.\n\nComment START for my free prompt pack.\n\n#digitalproducts #beginnerfriendly #onlinebusiness #sidehustle #etsytips",
+      "tiktok_caption": "You don't need these to sell digital products 👇\n1) Followers. Buyers find products by search on Etsy, Pinterest and Google.\n2) Expertise. You just need to be a few steps ahead.\n3) Design skills. Templates + AI do the heavy lifting.\nFree prompt pack: thedigitalprompt.store\n#digitalproducts #beginnerfriendly #sidehustle #etsytips",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-myths-v2.mp4"
+    },
+    {
+      "due": "2026-12-16T18:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-planner-v2.mp4",
+      "keyword": "PLANNER",
+      "instagram_caption": "January is the busiest month for planners. There's still time to make yours: AI writes the pages, Canva does the design.\n\nComment PLANNER for the prompt.\n\n#printableplanner #2027planner #digitalproducts #canvatips #aiprompts",
+      "tiktok_caption": "Make a 2027 planner in under an hour 👇\n1) Claude: Outline a 30-page goal planner: sections, prompts and trackers.\n2) Canva: pick a planner template, add your brand colors.\n3) Paste the pages in, export as a print-ready PDF.\n4) Claude: Write my listing: SEO title, description, 13 tags.\nMore prompts: thedigitalprompt.store\n#printableplanner #2027planner #canvatips #aiprompts",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-planner-v2.mp4"
+    },
+    {
+      "due": "2026-12-17T13:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-freebie.mp4",
+      "keyword": "START",
+      "instagram_caption": "Followers come and go. An email list is yours. Make a free one-page download that leads people to your paid product.\n\nComment START and I'll DM you my free prompt pack.\n\n#emaillist #leadmagnet #digitalproducts #aiprompts #smallbusiness",
+      "tiktok_caption": "Make a freebie that grows your email list 👇\n1) My paid product is [product]. Suggest 5 free one-page downloads that lead to it.\n2) Write the full checklist for idea 1. One page, short lines.\n3) Write a short post offering it free in exchange for an email.\nFree prompt pack: thedigitalprompt.store\n#emaillist #leadmagnet #aiprompts #smallbusiness",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-freebie.mp4"
+    },
+    {
+      "due": "2026-12-17T18:00:00-05:00",
+      "video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos/dp-prompts-product-v2.mp4",
+      "keyword": "PRODUCT",
+      "instagram_caption": "What you already know can become something you sell. 3 prompts: find the problem, outline it, write the listing.\n\nComment PRODUCT and I'll DM you all 3 + my free prompt pack.\n\n#digitalproducts #aiprompts #sidehustleideas #claudeai #passiveincome",
+      "tiktok_caption": "Turn what you know into a product 👇\n1) List 10 problems people ask me about [your skill]. Rank them by how much they'd pay to solve each one.\n2) Turn problem #1 into a 10-page beginner guide with a title that sells and a page-by-page outline.\n3) Write my listing: SEO title, short description, 13 search tags.\nFree prompt pack: thedigitalprompt.store\n#digitalproducts #aiprompts #sidehustle #claudeai",
+      "tiktok_video": "https://raw.githubusercontent.com/kamray80-prog/thedigitalprompt-media/main/videos-tiktok/dp-prompts-product-v2.mp4"
+    }
+  ]
 }
